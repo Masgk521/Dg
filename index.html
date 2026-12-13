@@ -1,139 +1,177 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Minecraft Beta 1.3_01 怀旧存档服</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: "Microsoft Yahei", sans-serif;
-        }
-        body {
-            background: #222;
-            background-image: url("bg.jpg");
-            background-size: cover;
-            background-position: center;
-            background-attachment: fixed;
-            color: #fff;
-            padding: 20px 12px;
-        }
-        .container {
-            max-width: 850px;
-            margin: 0 auto;
-        }
-        .header-box {
-            background: #966b3bdd;
-            padding: 24px 16px;
-            text-align: center;
-            border-radius: 12px;
-            margin-bottom: 20px;
-        }
-        .header-box h1 {
-            font-size: 38px;
-            margin-bottom: 8px;
-        }
-        .header-box p {
-            font-size: 20px;
-            opacity: 0.9;
-        }
-        .preview-img {
-            width: 100%;
-            border-radius: 10px;
-            margin-bottom: 20px;
-            box-shadow: 0 0 12px #0006;
-        }
-        .info-block {
-            background: #00000085;
-            border-left: 6px solid #70c860;
-            padding: 18px;
-            border-radius: 10px;
-            margin-bottom: 16px;
-        }
-        .info-block h2 {
-            font-size: 22px;
-            margin-bottom: 12px;
-            color: #89e878;
-        }
-        .info-block p, .info-block li {
-            font-size: 18px;
-            line-height: 1.7;
-            margin: 6px 0;
-        }
-        .link-item {
-            display: inline-block;
-            background: #2c68b8;
-            color: white;
-            text-decoration: none;
-            padding: 9px 14px;
-            border-radius: 8px;
-            margin: 6px 4px;
-        }
-        .link-item:hover {
-            background: #3880e0;
-        }
-        .warn-text {
-            color: #ffdd77;
-        }
-        .code-text {
-            background: #111;
-            color: #7cf97c;
-            padding: 8px 10px;
-            border-radius: 6px;
-            font-family: Consolas, monospace;
-            word-break: break-all;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Minecraft Beta 1.3_01 怀旧存档服</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:system-ui,sans-serif;}
+body{
+    background:#222;
+    background-image:url("bg.jpg");
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+    color:#eee;
+    padding:12px;
+}
+.container{max-width:900px;margin:0 auto;}
+.header{
+    background:#966b3bdd;
+    text-align:center;
+    padding:22px 14px;
+    border-radius:10px 10px 0 0;
+}
+.header h1{font-size:26px;margin-bottom:6px;}
+.header p{opacity:0.9;}
+.img-wrap{
+    background:#111;
+    padding:4px;
+}
+.img-wrap img{width:100%;display:block;border-radius:0;}
+.block{
+    background:#282828;
+    margin-bottom:12px;
+    border-left:5px solid #68c858;
+    padding:16px;
+}
+.block h3{color:#89e878;margin-bottom:10px;font-size:18px;}
+.block p{line-height:1.6;margin:5px 0;font-size:15px;}
+.addr-row{display:flex;gap:8px;margin:8px 0;}
+.addr-input{
+    flex:1;
+    background:#111;
+    color:#7cf97c;
+    border:none;
+    padding:10px;
+    border-radius:6px;
+    font-family:Consolas;
+    font-size:14px;
+}
+.copy-btn{
+    background:#28a745;
+    color:white;
+    border:none;
+    padding:0 14px;
+    border-radius:6px;
+    cursor:pointer;
+}
+.copy-btn:active{background:#218838;}
+.card-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0;}
+.card{background:#1f1f1f;padding:12px;border-radius:8px;}
+.card a{color:#63aaff;font-size:14px;display:inline-block;margin:4px 2px;}
+.tip-box{background:#443f28;padding:10px;border-radius:6px;margin:10px 0;color:#ffdd88;font-size:14px;}
+.step{margin:8px 0;line-height:1.7;}
+.footer{text-align:center;padding:14px;color:#aaa;font-size:13px;}
+@media(max-width:600px){
+    .card-row{grid-template-columns:1fr;}
+}
+</style>
 </head>
 <body>
-    <div class="container">
-        <div class="header-box">
-            <h1>Minecraft Beta 1.3_01 怀旧存档服</h1>
-            <p>一份来自 2014 年夏天的旧世界</p>
-        </div>
-
-        <img src="server.jpg" alt="服务器截图" class="preview-img">
-
-        <div class="info-block">
-            <h2>📜 存档信息</h2>
-            <p>存档创建时间：2014-07-17</p>
-            <p>版本：Minecraft Beta 1.3_01</p>
-            <p>最大人数：5 人｜无白名单，欢迎同好来访</p>
-            <p>服务器开放时段：08:30 — 次日 02:00</p>
-        </div>
-
-        <div class="info-block">
-            <h2>🌐 连接地址</h2>
-            <p class="code-text">d95ff38918e6.ofalias.ne</p>
-            <p>使用 Java 版 Beta 1.3_01 客户端连接</p>
-        </div>
-
-        <div class="info-block">
-            <h2>📥 启动器下载（按个人喜好自选）</h2>
-            <p>
-                <a href="https://pcl2mc.com/" target="_blank" class="link-item">PCL2 官网</a>
-                <span class="warn-text">提示：新版 PCL2（2.99.0.0+）不再内置游戏本体下载；如需直接下载版本，请使用旧版或自行导入版本。</span>
-            </p>
-            <p>
-                <a href="https://hmcl.huangyuhui.net/" target="_blank" class="link-item">HMCL 官网</a>
-                <span>跨平台，适合下载远古 Beta 版本。</span>
-            </p>
-        </div>
-
-        <div class="info-block">
-            <h2>📝 HMCL 下载 Beta 1.3_01 步骤</h2>
-            <ol>
-                <li>打开 HMCL，新建游戏实例；</li>
-                <li>选择「安装版本」，切换到 旧版 / Beta 分类；</li>
-                <li>找到 <strong>b1.3_01</strong>（Beta 1.3_01）；</li>
-                <li>选择合适的下载源，确认下载；</li>
-                <li>下载完成后，启动该版本，填入服务器地址即可联机。</li>
-            </ol>
-            <p class="warn-text">如果列表找不到，可以换镜像源，或者手动导入版本文件。</p>
-        </div>
-
+<div class="container">
+    <div class="header">
+        <h1>Minecraft Beta 1.3_01 怀旧存档服</h1>
+        <p>一份来自 2014 年夏天的旧世界</p>
     </div>
+    <div class="img-wrap">
+        <img src="server.jpg" alt="Minecraft Beta 1.3_01 存档截图：木屋、浮空建筑与草地">
+    </div>
+
+    <div class="block">
+        <h3>存档信息</h3>
+        <p>• 存档创建时间：2014-07-17</p>
+        <p>• 游戏版本：Minecraft Beta 1.3_01</p>
+        <p>• 最大人数：5 人｜无白名单，欢迎同好来访</p>
+        <p>• 服务器开放时段：08:30 — 次日 02:00</p>
+    </div>
+
+    <div class="block">
+        <h3>连接地址</h3>
+        <div class="addr-row">
+            <input class="addr-input" id="serverAddr" value="d95ff38918e6.ofalias.net:47136" readonly>
+            <button class="copy-btn" onclick="copyAddr()">复制地址</button>
+        </div>
+        <p>进入游戏后选择「多人游戏 → 添加服务器」，粘贴地址即可。仅支持 Beta 1.3_01 客户端接入。</p>
+    </div>
+
+    <div class="block">
+        <h3>启动器下载</h3>
+        <p>PCL2 和 HMCL 都是常用的 Minecraft Java 版第三方启动器，按个人使用习惯选择即可。</p>
+        <div class="card-row">
+            <div class="card">
+                <p><strong>PCL2</strong></p>
+                <p style="font-size:14px">Windows 平台常用启动器，界面简洁，支持版本隔离、账号切换和模组管理。</p>
+                <a href="https://github.com/LightHouseSoftware/pcl2" target="_blank">GitHub Releases</a>
+                <a href="#" target="_blank">第三方下载整理页</a>
+            </div>
+            <div class="card">
+                <p><strong>HMCL</strong></p>
+                <p style="font-size:14px">跨平台启动器，支持 Windows、macOS 和 Linux，旧版本下载与 Java 配置通常更方便。</p>
+                <a href="https://hmcl.huangyuhui.net/" target="_blank">官方下载页</a>
+                <a href="https://github.com/HMCL-dev/HMCL" target="_blank">GitHub Releases</a>
+            </div>
+        </div>
+        <div class="tip-box">
+            提示：HMCL 可优先使用官网下载页；PCL2 请优先通过 GitHub Releases 或作者公开渠道下载。第三方整理页仅作备用，下载后建议核对文件来源，避免从不明软件站获取捆绑安装包。
+        </div>
+    </div>
+
+    <div class="block">
+        <h3>下载 Beta 1.3_01</h3>
+        <p style="font-weight:bold;margin-bottom:6px;">HMCL 安装步骤</p>
+        <div class="step">
+            1. 打开 HMCL，首次使用时选择离线账号或登录合法的 Minecraft 账号。
+        </div>
+        <div class="step">
+            2. 进入左侧「下载」页面，选择「游戏」或「安装新游戏版本」。
+        </div>
+        <div class="step">
+            3. 在版本类型中选择「远古版」；如果没有分类，直接在搜索框输入 1.3_01。
+        </div>
+        <div class="step">
+            4. 找到 Beta 1.3_01 后点击安装。若启动器提示 Java 环境，按提示安装推荐版本；老版本启动异常时可尝试 Java 8。
+        </div>
+        <div class="step">
+            5. 安装完成后回到启动页，在版本列表中选择 Beta 1.3_01，点击启动。
+        </div>
+        <div class="step">
+            6. 进入游戏后打开「多人游戏」，添加服务器并填写上方地址。
+        </div>
+
+        <p style="font-weight:bold;margin:14px 0 6px;">PCL2 注意事项</p>
+        <p>截至 2026 年 12 月，PCL2 正式版 2.99.0.0 起已不再提供游戏本体在线下载。若你使用的是仍保留下载功能的旧版 PCL2，可尝试：</p>
+        <div class="step">1. 进入「下载 → 游戏」。</div>
+        <div class="step">2. 选择「远古版」，搜索并安装 Beta 1.3_01。</div>
+        <div class="step">3. 安装完成后在启动页选择该版本启动。</div>
+        <p style="margin-top:8px;">如果新版 PCL2 中没有下载入口，可以先用 HMCL 装好 Beta 1.3_01，再让 PCL2 使用同一个游戏目录，或把对应版本文件放入 PCL2 的 .minecraft/versions 目录。不建议为了下载旧版本从非官方渠道获取所谓“解锁版”。</p>
+    </div>
+
+    <div class="block">
+        <h3>进服欢迎语</h3>
+        <p>欢迎来到这个封存于 2014 年的旧世界，这里没有复杂的机制，只有早年亲手搭建的建筑，请温柔对待这片回忆。</p>
+    </div>
+
+    <div class="block">
+        <h3>简单约定</h3>
+        <p>• 服务器配置有限，请不要制造大量实体、高频红石造成卡顿。</p>
+        <p>• 尽量不要随意破坏老建筑，这是十几年前留下来的存档。</p>
+        <p>• 怪物自然生成已关闭，适合安静闲逛、怀旧生存。</p>
+        <p>• 服务器为个人测试怀旧服，随时可能重启、备份维护。</p>
+    </div>
+
+    <div class="footer">
+        只为等候同样喜欢远古 Beta 版本的旅人
+    </div>
+</div>
+
+<script>
+function copyAddr(){
+    const inp = document.getElementById("serverAddr");
+    inp.select();
+    navigator.clipboard.writeText(inp.value);
+    alert("地址已复制！");
+}
+</script>
 </body>
 </html>
